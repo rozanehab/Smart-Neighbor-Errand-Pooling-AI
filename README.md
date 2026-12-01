@@ -1,4 +1,6 @@
 🚚 Smart Neighbor & Errand Pooling AI
+
+
 An AI-Powered Collaborative Delivery & Ride-Pooling System for Local Communities
 📌 Problem Statement
 In residential neighborhoods, compounds, and university areas, neighbors frequently place separate delivery orders (from supermarkets, pharmacies, or restaurants) or make individual errands to the same destinations at the exact same time.
